@@ -36,7 +36,7 @@ My work spans healthcare, civic-tech, and fintech domains — from building role
 **Open To:**
 - Software Development Internships
 - Full Stack Development Projects
-- AI/ML Integrtion
+- AI/ML Integration 
 ---
 
 ## Tech Stack
@@ -146,17 +146,18 @@ A personal finance tracker where the goal was to make an AI assistant genuinely 
 
 ## Experience
 
-**Frontend Development Intern · HiTutor**
-*Aug 2025 – Present · Remote*
 
-Contributing to student and teacher-facing dashboards as part of a remote engineering team, with a focus on reusable, consistent UI architecture.
+### 💼 Frontend Development Intern | HiTutor
 
-- Developed 7+ responsive UI components using React.js, ensuring consistency across student and teacher dashboards
-- Engineered 10+ reusable modules, reducing development time for new features and improving maintainability
-- Collaborated with backend teams to integrate APIs and align frontend architecture with business requirements
-- Used Git/GitHub for version control and participated in collaborative code reviews in an Agile environment
+**August 2025 – March 2026 | Remote**
 
-`React.js` `Git` `GitHub` `REST APIs` `Agile`
+- Developed 7+ responsive UI components using React.js and Tailwind CSS for student and teacher dashboards.
+- Engineered 10+ reusable modules using component composition to improve maintainability and UI consistency.
+- Translated product requirements into responsive and maintainable user interfaces.
+- Collaborated with frontend developers through Agile sprints, Git-based workflows, and code reviews.
+
+**Technologies:** React.js · JavaScript · Tailwind CSS · Git · GitHub · Agile
+
 
 **Community Research Member · BU Research Society**
 *Oct 2024 – Sept 2025 · Greater Noida*
