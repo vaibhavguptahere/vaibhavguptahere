@@ -156,7 +156,7 @@ A personal finance tracker where the goal was to make an AI assistant genuinely 
 - Translated product requirements into responsive and maintainable user interfaces.
 - Collaborated with frontend developers through Agile sprints, Git-based workflows, and code reviews.
 
-**Technologies:** React.js · JavaScript · Tailwind CSS · Git · GitHub · Agile
+`React.js` `JavaScript` `Tailwind CSS` `Git` `GitHub` `Agile`
 
 
 **Community Research Member · BU Research Society**
