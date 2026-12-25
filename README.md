@@ -147,9 +147,8 @@ A personal finance tracker where the goal was to make an AI assistant genuinely 
 ## Experience
 
 
-### 💼 Frontend Development Intern | HiTutor
-
-**August 2025 – March 2026 | Remote**
+### Frontend Development Intern | HiTutor
+*August 2025 – March 2026 | Remote*
 
 - Developed 7+ responsive UI components using React.js and Tailwind CSS for student and teacher dashboards.
 - Engineered 10+ reusable modules using component composition to improve maintainability and UI consistency.
@@ -159,8 +158,8 @@ A personal finance tracker where the goal was to make an AI assistant genuinely 
 `React.js` `JavaScript` `Tailwind CSS` `Git` `GitHub` `Agile`
 
 
-**Community Research Member · BU Research Society**
-*Oct 2024 – Sept 2025 · Greater Noida*
+### Community Research Member | BU Research Society
+*Oct 2024 – Sept 2025 | Greater Noida*
 
 Contributed to the university's research community through event organization and technical writing.
 
