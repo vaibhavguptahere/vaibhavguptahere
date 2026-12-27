@@ -16,7 +16,6 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white)](https://vaibhavgportfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vaibhavguptahere-/)
 [![Email](https://img.shields.io/badge/Email-4C1D95?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guptavaibhavg2005@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=orange)](https://leetcode.com/u/vaibhavguptahere/)
 [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/vaibhavguptahere)
 
 <br/>
@@ -92,37 +91,23 @@ I'm a computer science undergraduate building web applications across healthcare
 
 **Automated Testing**
 
-<img src="https://skillicons.dev/icons?i=vitest" alt="Vitest" />
-
 ![Pytest](https://img.shields.io/badge/Pytest-6D28D9?style=flat-square&logo=pytest&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-6D28D9?style=flat-square)
 ![Unit Testing](https://img.shields.io/badge/Unit%20Testing-6D28D9?style=flat-square)
 ![Integration Testing](https://img.shields.io/badge/Integration%20Testing-6D28D9?style=flat-square)
-![End-to-End Testing](https://img.shields.io/badge/End-to-End%20Testing-6D28D9?style=flat-square)
 ![Coverage Reporting](https://img.shields.io/badge/Coverage%20Reporting-6D28D9?style=flat-square)
 ![ESLint](https://img.shields.io/badge/ESLint-6D28D9?style=flat-square&logo=eslint&logoColor=white)
 
-</div>
-
-### Applied AI & Machine Learning
+**Applied AI & Machine Learning**
 
 ![Python](https://img.shields.io/badge/Python-6D28D9?style=flat-square&logo=python&logoColor=white)
-![Azure AI Search](https://img.shields.io/badge/Azure%20AI%20Search-6D28D9?style=flat-square)
-![Azure OpenAI](https://img.shields.io/badge/Azure%20OpenAI-6D28D9?style=flat-square&logo=openai&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-6D28D9?style=flat-square)
 ![Ollama](https://img.shields.io/badge/Ollama-6D28D9?style=flat-square&logo=ollama&logoColor=white)
 ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-6D28D9?style=flat-square&logo=huggingface&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-6D28D9?style=flat-square)
 ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-6D28D9?style=flat-square)
 ![Data Preprocessing](https://img.shields.io/badge/Data%20Preprocessing-6D28D9?style=flat-square)
-
-| Capability | Technologies |
-|---|---|
-| Retrieval-Augmented Generation | Azure AI Search, Azure OpenAI |
-| Query classification & routing | Sentence Transformers, local classifiers, Ollama |
-| Structured AI extraction | Groq, Llama 3.3, Zod |
-| Applied AI | Source-grounded responses, prompt engineering, document retrieval |
+</div>
 
 ---
 
@@ -208,20 +193,6 @@ Built for the HPCL problem statement, UrjaSetu converts public industrial news a
 
 </details>
 
-<details>
-<summary><strong>More repositories</strong></summary>
-
-<br/>
-
-| Project | Description |
-|---|---|
-| [Bachat Bhai](https://github.com/vaibhavguptahere/BachatBhai) | AI-powered personal finance tracking, budgets and automated email summaries |
-| [JanConnect](https://github.com/vaibhavguptahere/Jan-connect-updated) | Civic issue reporting with geolocation and role-specific workflows |
-| [Faktify](https://github.com/vaibhavguptahere/Faktify-FakeNewsDetection) | AI-assisted fake news detection — Google Solution Challenge 2025 |
-| [Route 53 DNS Management Project](https://github.com/vaibhavguptahere/route53) | Hosted-zone and DNS-record management with Next.js, TypeScript, FastAPI and SQLite |
-
-</details>
-
 ---
 
 ## Engineering Evidence
@@ -248,21 +219,6 @@ _Metrics reflect the completed test runs; coverage badges above are snapshots, n
 
 ---
 
-## Problem Solving
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-160%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/vaibhavguptahere/)
-![Badge](https://img.shields.io/badge/2026-200%20Days%20Badge-6D28D9?style=for-the-badge)
-
-<img src="https://leetcard.jacoblin.cool/vaibhavguptahere?theme=dark&font=Fira%20Code" alt="LeetCode profile statistics" />
-
-</div>
-
-Practice in C++ and SQL, with a focus on strengthening data structures and algorithms, including graphs, trees and dynamic programming.
-
----
-
 ## Certifications & Achievements
 
 <div align="center">
@@ -275,8 +231,7 @@ Practice in C++ and SQL, with a focus on strengthening data structures and algor
 |---|---|
 | IIT Roorkee E-Summit Productathon 2026 | Top-10 National Finalist · Team Omega · UrjaSetu |
 | AWS Certified Cloud Practitioner | Amazon Web Services · 2026 |
-| Google Solution Challenge 2025 | Participant · Faktify |
-| ResCon 4.0 | Co-organizer · BU Research Society |
+| ResCon 4.0 | Research Development Team Member · BU Research Society |
 | Bennett University | CGPA 8.82/10 |
 
 ### Volunteer Experience
@@ -294,16 +249,6 @@ Practice in C++ and SQL, with a focus on strengthening data structures and algor
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vaibhavguptahere&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="35%"/>
 
 <img src="https://streak-stats.demolab.com/?user=vaibhavguptahere&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="70%"/>
-
-</div>
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vaibhavguptahere&theme=react-dark&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9" width="100%"/>
 
 </div>
 
