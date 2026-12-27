@@ -27,26 +27,15 @@
 
 ---
 
-## `$ whoami` — About Me
+## About Me
 
-```yaml
-name: Vaibhav Gupta
-university: Bennett University
-degree: B.Tech Computer Science & Engineering
-batch: 2024–2028
-cgpa: 8.82/10
-focus:
-  - Full-stack software engineering
-  - Applied AI and retrieval-augmented generation
-  - API security, automated testing and DevOps
-open_to: Software development internships
-```
+**B.Tech Computer Science & Engineering (2024–2028)** · Bennett University · CGPA: 8.82/10
 
 I'm a computer science undergraduate building web applications across healthcare, enterprise knowledge retrieval and industrial demand intelligence. I enjoy turning real-world problems into maintainable software with secure APIs, automated tests and reliable workflows.
 
 ---
 
-## `$ git log --oneline` — Experience
+## Experience
 
 ### Frontend Development Intern | HiTutor
 *August 2025 – March 2026 · Remote*
@@ -66,7 +55,7 @@ I'm a computer science undergraduate building web applications across healthcare
 
 ---
 
-## `$ ls ./stack` — Technical Skills
+## Technical Skills
 
 <div align="center">
 
@@ -115,7 +104,7 @@ I'm a computer science undergraduate building web applications across healthcare
 
 </div>
 
-### `$ cat ./stack/applied-ai.md`
+### Applied AI & Machine Learning
 
 ![Python](https://img.shields.io/badge/Python-6D28D9?style=flat-square&logo=python&logoColor=white)
 ![Azure AI Search](https://img.shields.io/badge/Azure%20AI%20Search-6D28D9?style=flat-square)
@@ -137,16 +126,16 @@ I'm a computer science undergraduate building web applications across healthcare
 
 ---
 
-## `$ gh repo list vaibhavguptahere` — Featured Projects
+## Featured Projects
 
 <details open>
-<summary><strong>01 / Breathline — Medical Records Management Platform</strong></summary>
+<summary><strong>Breathline — Medical Records Management Platform</strong></summary>
 
 <br/>
 
 A multi-role healthcare platform for patients, doctors and emergency responders, supporting authenticated medical record access and QR-based emergency workflows.
 
-[![Repository](https://img.shields.io/badge/gh%20repo%20view-Breathline-6D28D9?style=flat-square&logo=github)](https://github.com/vaibhavguptahere/Breathline-Medicard-platform)
+[![Repository](https://img.shields.io/badge/Repository-Breathline-6D28D9?style=flat-square&logo=github)](https://github.com/vaibhavguptahere/Breathline-Medicard-platform)
 ![Tests](https://img.shields.io/badge/Tests-58%20passed-238636?style=flat-square)
 ![Line coverage](https://img.shields.io/badge/Line%20coverage-81.8%25-238636?style=flat-square)
 [![CI](https://github.com/vaibhavguptahere/Breathline-Medicard-platform/actions/workflows/ci.yml/badge.svg)](https://github.com/vaibhavguptahere/Breathline-Medicard-platform/actions/workflows/ci.yml)
@@ -166,13 +155,13 @@ A multi-role healthcare platform for patients, doctors and emergency responders,
 </details>
 
 <details open>
-<summary><strong>02 / Beacon — Enterprise AI Query Router</strong></summary>
+<summary><strong>Beacon — Enterprise AI Query Router</strong></summary>
 
 <br/>
 
 An enterprise AI assistant that classifies HR, IT and Finance queries, handles clarification and out-of-scope requests, and generates answers with relevant sources through RAG.
 
-[![Repository](https://img.shields.io/badge/gh%20repo%20view-Beacon-6D28D9?style=flat-square&logo=github)](https://github.com/vaibhavguptahere/Beacon-EnterpriseAIQueryRouter)
+[![Repository](https://img.shields.io/badge/Repository-Beacon-6D28D9?style=flat-square&logo=github)](https://github.com/vaibhavguptahere/Beacon-EnterpriseAIQueryRouter)
 ![Backend tests](https://img.shields.io/badge/Pytest-33%20passed-238636?style=flat-square)
 ![Playwright](https://img.shields.io/badge/Playwright-4%20passed-238636?style=flat-square)
 ![Backend coverage](https://img.shields.io/badge/Backend%20coverage-79%25-238636?style=flat-square)
@@ -194,7 +183,7 @@ An enterprise AI assistant that classifies HR, IT and Finance queries, handles c
 </details>
 
 <details open>
-<summary><strong>03 / UrjaSetu — Industrial Demand Intelligence Platform</strong></summary>
+<summary><strong>UrjaSetu — Industrial Demand Intelligence Platform</strong></summary>
 
 <br/>
 
@@ -202,7 +191,7 @@ An enterprise AI assistant that classifies HR, IT and Finance queries, handles c
 
 Built for the HPCL problem statement, UrjaSetu converts public industrial news and tender signals into potential B2B sales opportunities.
 
-[![Repository](https://img.shields.io/badge/gh%20repo%20view-UrjaSetu-6D28D9?style=flat-square&logo=github)](https://github.com/vaibhavguptahere/Productathon_IIT_Roorkee)
+[![Repository](https://img.shields.io/badge/Repository-UrjaSetu-6D28D9?style=flat-square&logo=github)](https://github.com/vaibhavguptahere/Productathon_IIT_Roorkee)
 ![Productathon](https://img.shields.io/badge/IIT%20Roorkee-Top%2010%20National%20Finalist-A78BFA?style=flat-square)
 
 **Engineering highlights**
@@ -235,7 +224,7 @@ Built for the HPCL problem statement, UrjaSetu converts public industrial news a
 
 ---
 
-## `$ npm run test:coverage && python -m pytest` — Engineering Evidence
+## Engineering Evidence
 
 | Check | Breathline | Beacon |
 |---|---|---|
@@ -247,19 +236,19 @@ Built for the HPCL problem statement, UrjaSetu converts public industrial news a
 
 _Metrics reflect the completed test runs; coverage badges above are snapshots, not live coverage feeds._
 
-### `$ docker compose up --build` — DevOps & Cloud
+### DevOps & Cloud
 
 - **Beacon:** containerized frontend and FastAPI backend, Docker Compose orchestration, CI and Sentry monitoring.
 - **Breathline:** CI for linting, automated tests, test coverage and production build verification.
 
-### `$ aws --help` — Cloud Foundations
+### Cloud Foundations
 
 - AWS Certified Cloud Practitioner, with foundational knowledge of cloud services, security and architecture.
 - Experience deploying web applications using Vercel and Render.
 
 ---
 
-## `$ cat ./dsa/progress.md` — Problem Solving
+## Problem Solving
 
 <div align="center">
 
@@ -274,7 +263,7 @@ Practice in C++ and SQL, with a focus on strengthening data structures and algor
 
 ---
 
-## `$ cat ./credentials.md` — Certifications & Achievements
+## Certifications & Achievements
 
 <div align="center">
 
@@ -290,14 +279,14 @@ Practice in C++ and SQL, with a focus on strengthening data structures and algor
 | ResCon 4.0 | Co-organizer · BU Research Society |
 | Bennett University | CGPA 8.82/10 |
 
-### `$ cat ./community.md` — Volunteer Experience
+### Volunteer Experience
 
 - **Google Cloud Arcade Facilitator Program** — Student participant, May 2025 – July 2025. Completed hands-on cloud labs and earned Novice-level rewards.
 - **Internshala Student Partner** — October 2024 – February 2025. Promoted internship and skill-development opportunities for students.
 
 ---
 
-## `$ gh api /users/vaibhavguptahere` — GitHub Analytics
+## GitHub Analytics
 
 <div align="center">
 
@@ -310,7 +299,7 @@ Practice in C++ and SQL, with a focus on strengthening data structures and algor
 
 ---
 
-## `$ git log --graph` — Contribution Activity
+## Contribution Activity
 
 <div align="center">
 
@@ -320,7 +309,7 @@ Practice in C++ and SQL, with a focus on strengthening data structures and algor
 
 ---
 
-## `$ gh workflow view` — Contribution Snake
+## Contribution Snake
 
 <div align="center">
 
@@ -332,11 +321,6 @@ Practice in C++ and SQL, with a focus on strengthening data structures and algor
 
 
 <div align="center">
-
-```bash
-# Build. Test. Learn. Repeat.
-git commit -m "keep improving"
-```
 
 **Let's connect and build something meaningful.**
 
